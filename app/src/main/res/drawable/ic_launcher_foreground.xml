@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle phone screen frame -->
+    <path
+        android:fillColor="#FF1A202C"
+        android:pathData="M30,22h48c3.31,0 6,2.69 6,6v52c0,3.31 -2.69,6 -6,6H30c-3.31,0 -6,-2.69 -6,-6V28c0,-3.31 2.69,-6 6,-6z" />
+    <!-- Slim glowing top ticker bar -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M24,33h60v11H24z" />
+    <!-- Ticker dot icon -->
+    <path
+        android:fillColor="#FF0A0C10"
+        android:pathData="M33,38.5m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <!-- Ticker text lines -->
+    <path
+        android:fillColor="#FF0A0C10"
+        android:pathData="M41,37h34v3H41z" />
+    <!-- Centered punch-hole camera dot hint -->
+    <path
+        android:fillColor="#FF050608"
+        android:pathData="M54,27.5m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+</vector>
